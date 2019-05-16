@@ -1,7 +1,7 @@
 # **Introduction**
 ***
 
-     Vehicular communications is a growing area of communications between vehicles and including roadside communication infrastructure. Advances in wireless communications are making possible sharing of information through real time communications between vehicles and infrastructure. This has led to applications to increase safety of vehicles and communication between passengers and the Internet. Standardization efforts on vehicular communication are also underway to make vehicular transportation safer, greener and easier.
+Vehicular communications is a growing area of communications between vehicles and including roadside communication infrastructure. Advances in wireless communications are making possible sharing of information through real time communications between vehicles and infrastructure. This has led to applications to increase safety of vehicles and communication between passengers and the Internet. Standardization efforts on vehicular communication are also underway to make vehicular transportation safer, greener and easier.
 
      The Software Defined Networking (SDN) paradigm, through control and data plane separation and centralized intelligence, is considered a key technology enabler to achieve flexible, programmable, and high-performing next-generation vehicular networks. SDN has been mainly conceived for carrier infrastructures, especially in data centers domains and access networks. Its application to Vehicular Ad-hoc NETworks (VANETs) has been proposed only in recent years. Since the pioneering work in, preliminary investigations, mainly at high architectural and theoretical level, have been proposed to show the potential of SDN to enhance resource management in VANETs.
 
